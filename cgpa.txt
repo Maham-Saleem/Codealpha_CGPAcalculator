@@ -1,0 +1,42 @@
+1 8
+TP
+a 3
+TP Lab
+A 1
+CT
+A 2
+CT lab
+A 1
+W
+A 3
+alculus
+A 3
+deology
+A 2
+hysics
+A 3
+2 4
+
+a 2
+
+a 3
+
+a 3
+
+a 4
+3 4
+Data structures
+A 3
+Data Bases
+A- 3
+Personal Grooming
+A 2
+Algebra
+A 3
+1 3
+Calculus
+A 3
+iTP
+A 3
+physics
+A- 2
